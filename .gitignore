@@ -1,0 +1,23 @@
+# Don't push the prebuilt zip uploads
+*.zip
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local secrets (deep-research uses .env, never commit it)
+.env
+.env.local
+**/.env
+
+# Python venvs (in case anyone sets one up under a skill folder)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor scratch
+.vscode/
+.idea/
+*.swp
